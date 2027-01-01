@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "perekup",
+  "version": "${version}",
+  "name": "Перекуп",
+  "description": "Симулятор перекупщика: объявления, торг, встречи и мошенники.",
+  "license": "MIT",
+  "icon": "assets/perekup/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.perekup.PerekupMod"],
+    "client": ["ru.perekup.client.PerekupClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}

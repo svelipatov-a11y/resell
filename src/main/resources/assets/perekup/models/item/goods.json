@@ -1,0 +1,92 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "perekup:item/goods/card"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "perekup:item/goods/sneakers"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "perekup:item/goods/hoodie"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "perekup:item/goods/jacket"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "perekup:item/goods/chair"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "perekup:item/goods/sofa"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "perekup:item/goods/lamp"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "perekup:item/goods/phone"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "perekup:item/goods/console"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "perekup:item/goods/laptop"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 10
+   },
+   "model": "perekup:item/goods/gpu"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 11
+   },
+   "model": "perekup:item/goods/coin"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 12
+   },
+   "model": "perekup:item/goods/vinyl"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 13
+   },
+   "model": "perekup:item/goods/dragon"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 14
+   },
+   "model": "perekup:item/goods/card"
+  }
+ ]
+}
